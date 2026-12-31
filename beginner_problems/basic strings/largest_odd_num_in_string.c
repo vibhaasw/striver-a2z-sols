@@ -18,6 +18,7 @@ char *task(char *s){
     }
     return s + start;
 }
+
 int main() {
     char num[] = "5347";
     printf("%s",task(num));
